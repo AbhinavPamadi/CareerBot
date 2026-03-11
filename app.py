@@ -47,7 +47,7 @@ def lookup_kb(user_input):
 # ------------------ LLM factory ------------------
 def get_llm():
     return ChatGroq(
-        model_name="meta-llama/llama-4-maverick-17b-128e-instruct",
+        model_name="llama-3.3-70b-versatile",
         groq_api_key=GROQ_API_KEY,
         temperature=0.2,
         streaming=True
